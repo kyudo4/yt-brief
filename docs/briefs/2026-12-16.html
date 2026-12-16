@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief 2026-12-16 — yt-brief</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <h1>📋 Brief 2026-12-16</h1>
+  <nav><a href="../index.html">dzisiaj</a> · <a href="../briefs/index.html">archiwum</a></nav>
+</header>
+
+
+<section class="toc">
+  <h2>Pomysły na dziś (1)</h2>
+  <ol>
+
+    <li><a href="#temat-310">Krzywa BN254 w Tornado Cash a ryzyko kwantowe</a>
+
+        <span class="badge review brak_draftu">bez draftu</span>
+        <span class="badge upd">aktualizacja</span>
+        — <span class="teaser">Eksperci ostrzegają, że wykorzystywana w protokołach prywatności krzywa kryptograficzna BN254 może stać się podatna na ataki algorytmów AI i komputerów kwantowych.</span></li>
+
+  </ol>
+</section>
+
+
+
+<article class="topic" id="temat-310">
+  <h2>Krzywa BN254 w Tornado Cash a ryzyko kwantowe</h2>
+  <p class="lead">Postęp w kryptografii i sztucznej inteligencji stawia pod znakiem zapytania bezpieczeństwo standardów używanych m.in. w Tornado Cash, co wymusza kosztowną migrację protokołów.</p>
+
+
+  <p class="no-draft">bez draftu — temat zbyt suchy</p>
+
+
+  <details class="cheatsheet" open>
+    <summary>🧠 Ściąga — żebyś wiedział o czym piszesz</summary>
+
+
+    <h3>Aktualizacja — co się zmieniło od wczoraj</h3>
+    <p>Temat ochrony przed zagrożeniami kwantowymi przeszedł z ogólnych planów sieci Base na konkretny problem starszych standardów kryptograficznych. W narracji kanałów pojawił się nacisk na pilną potrzebę kosztownych migracji protokołów, takich jak Tornado Cash, w obliczu postępów sztucznej inteligencji. Aktualne pozostaje jednak wyzwanie technologiczne związane z adaptacją infrastruktury blockchain do nadchodzących realiów kwantowych.</p>
+    <p class="meta">poprzednio: Sieć Base przygotowuje się na kryptografię postkwantową (2026-12-12)</p>
+
+
+    <h3>Kto co mówi</h3>
+    <ul>
+
+      <li><a href="https://www.youtube.com/watch?v=xhS7gMv4nDk&amp;t=1576s" target="_blank"><strong>Unchained</strong></a>: Krzywa BN254 używana w Tornado Cash i innych protokołach staje się podatna na potencjalne złamanie przez AI i komputery kwantowe, co wymaga kosztownej migracji na bezpieczniejsze rozwiązania.
+          <span class="meta">(With Tornado Cash Insecure, Where Does Crypto Privacy Go?)</span></li>
+
+    </ul>
+    <p><em>Dyskusja skupia się wyłącznie na technicznych wyzwaniach związanych z przyszłą odpornością kryptografii.</em></p>
+
+
+
+
+
+
+
+
+    <h3>Co z tego wynika</h3>
+    <p>Dla inwestorów oznacza to konieczność śledzenia procesów aktualizacji protokołów prywatności, które w najbliższych latach będą musiały przejść na standardy odporne na ataki kwantowe.</p>
+
+  </details>
+</article>
+
+
+
+<footer>yt-brief · liczby w kartach pochodzą z API (CoinGecko, Yahoo, alternative.me); poziomy z filmów oznaczone „wg [kanał]”. Brief nie publikuje ani nie wysyła nic automatycznie — decyzja należy do Ciebie.</footer>
+
+<script>
+function fallbackCopy(text){
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); } finally { document.body.removeChild(ta); }
+}
+document.querySelectorAll('button.copy').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var text = document.getElementById(btn.dataset.copy).innerText;
+    var done = function(){
+      var old = btn.textContent; btn.textContent = 'Skopiowano ✓';
+      setTimeout(function(){ btn.textContent = old; }, 1500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+});
+</script>
+</body>
+</html>
